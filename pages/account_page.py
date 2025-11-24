@@ -1,5 +1,3 @@
-import allure
-
 from pages.base_pages import BasePage
 from locators.account_locators import Account_locators
 from locators.main_locators import Main_locators

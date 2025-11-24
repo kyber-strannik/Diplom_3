@@ -10,9 +10,9 @@ import urls
 def driver(request):
     browser_name = request.param
     if browser_name == 'chrome':        
-        driver = webdriver.Chrome()# дописать опции 
+        driver = webdriver.Chrome()
     elif browser_name == 'firefox':
-        driver = webdriver.Firefox()# дописать опции 
+        driver = webdriver.Firefox() 
     driver.maximize_window()
     driver.get(urls.BASE_URL)
     yield driver
